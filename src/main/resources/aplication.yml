@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/api-auth-erlon
+    username: postgres
+    password: root
+
+server:
+  port:
+    8080
