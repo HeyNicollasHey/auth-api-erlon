@@ -33,7 +33,6 @@ public class RateLimitFilter extends OncePerRequestFilter {
             return;
         }
 
-        // continua para o controller
         filterChain.doFilter(request, response);
     }
 }
